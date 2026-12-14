@@ -116,6 +116,15 @@ section.block h2 {
 .course h3 { margin: 0 0 4px; font-family: var(--serif); font-weight: 600; font-size: 1.22rem; color: var(--navy); }
 .course h3 a { text-decoration: none; }
 .course h3 a:hover { text-decoration: underline; }
+.course .extra { font-size: 0.85rem; }
+.course .sep { margin: 0 8px; color: var(--muted); }
+
+/* Full text of an op-ed */
+.oped { max-width: 70ch; padding-top: 56px; }
+.oped h1 { margin: 0 0 12px; font-family: var(--serif); font-weight: 600; font-size: 1.9rem; line-height: 1.25; color: var(--navy); }
+.oped .source { margin: 18px 0 28px; padding: 14px 18px; background: var(--stone); font-size: 0.93rem; }
+.oped p { margin: 0 0 16px; }
+
 .empty { color: var(--muted); margin: 0; }
 
 /* Footer */
