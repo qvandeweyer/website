@@ -78,7 +78,13 @@ section.block h2 {
 }
 
 /* Papers */
-.papers { list-style: none; margin: 0; padding: 0; counter-reset: paper; }
+#research { counter-reset: paper; }
+.papers { list-style: none; margin: 0; padding: 0; }
+.group {
+  margin: 40px 0 4px; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--navy);
+}
+h2 + .group { margin-top: 0; }
 .paper { position: relative; padding: 22px 0 22px 46px; border-bottom: 1px solid var(--stone); counter-increment: paper; }
 .paper:last-child { border-bottom: 0; }
 .paper::before {
