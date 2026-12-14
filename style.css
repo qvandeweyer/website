@@ -114,6 +114,8 @@ section.block h2 {
 .course { padding: 14px 0; border-bottom: 1px solid var(--stone); }
 .course:last-child { border-bottom: 0; }
 .course h3 { margin: 0 0 4px; font-family: var(--serif); font-weight: 600; font-size: 1.22rem; color: var(--navy); }
+.course h3 a { text-decoration: none; }
+.course h3 a:hover { text-decoration: underline; }
 .empty { color: var(--muted); margin: 0; }
 
 /* Footer */
